@@ -4,6 +4,7 @@ Addons I work on:
 - [Auctionator](https://github.com/TheMouseNest/Auctionator/) - Auction house addon, including shopping, selling and cancelling tabs and a full scan feature to save the current prices to show them in tooltips.
 - [Baganator](https://curseforge.com/wow/addons/baganator/) - Category groups or single bag inventory addon, searching, sorting, browsing offline inventories, currency tracking and item location info tooltips.
 - [Platynator](https://curseforge.com/wow/addons/platynator) - Highly flexible and optimised nameplates with easy to use settings.
+- [Coolinator](https://www.curseforge.com/wow/addons/coolinator) - A CDM replacement
 - [Chattynator](https://curseforge.com/wow/addons/chattynator/) - Chat frame overhaul. With smooth scrollings and many QoL features.
 - [Journalator](https://github.com/TheMouseNest/Journalator/) - Tracks: Auction house activity, vendoring, questing, loot and crafting orders
 - [Collectionator](https://github.com/TheMouseNest/Collectionator/) - Shows unlearned transmog, pets, recipes, toys and mounts on the auction house.
