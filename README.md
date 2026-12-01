@@ -1,7 +1,7 @@
 I work on World of Warcraft addons, including Auctionator, putting in a lot of time and effort to make them work well and add new features.
 
 Addons I work on:
-- [Auctionator](https://github.com/TheMouseNest/Auctionator/) - Auction house addon, including shopping, selling and cancelling tabs and a full scan feature to save the current prices to show them in tooltips.
+- [Auctionator](https://curseforge.com/wow/addons/auctionator/) - Auction house addon, including shopping, selling and cancelling tabs and a full scan feature to save the current prices to show them in tooltips.
 - [Baganator](https://curseforge.com/wow/addons/baganator/) - Category groups or single bag inventory addon, searching, sorting, browsing offline inventories, currency tracking and item location info tooltips.
 - [Platynator](https://curseforge.com/wow/addons/platynator) - Highly flexible and optimised nameplates with easy to use settings.
 - [Coolinator](https://www.curseforge.com/wow/addons/coolinator) - A CDM replacement
